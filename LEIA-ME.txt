@@ -1,0 +1,8 @@
+Notchi 0.2.0 - edicao em portugues do Brasil (Windows 10/11, 64 bits)
+
+1. Feche o Notchi antigo, se estiver aberto.
+2. Extraia esta pasta onde quiser manter o programa.
+3. Abra notchi.exe.
+
+Se algum texto aparecer em outro idioma: Configuracoes > Geral > Idioma > Portugues (Brasil).
+O programa nao tem assinatura digital; o Windows pode exibir um aviso.
